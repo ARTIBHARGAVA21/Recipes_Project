@@ -1,0 +1,52 @@
+{
+  "info": {
+    "name": "Recipe API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Obtain Token",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\\n  \"username\":\"creator\",\\n  \"password\":\"pass\"\\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/token-auth/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "token-auth",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Recipes",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/recipes/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "recipes",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
